@@ -1,0 +1,31 @@
+# 密钥与本地配置：永不提交
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 生成物媒体文件：成片走静态站与平台分发，不进代码仓库
+*.mp4
+*.mov
+*.avi
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+# 例外：文档里明确要展示的对照图可以放行
+!docs/**/*.png
+!docs/**/*.jpg
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
